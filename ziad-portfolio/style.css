@@ -752,6 +752,19 @@ body {
 
 .project-mini p { font-size: 0.85rem; }
 
+.project-mini-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 0.75rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.3s;
+}
+
+.project-mini-link:hover { color: var(--text); transform: translateX(4px); }
+
 /* ===== FOOTER ===== */
 footer {
     border-top: 1px solid var(--border);
