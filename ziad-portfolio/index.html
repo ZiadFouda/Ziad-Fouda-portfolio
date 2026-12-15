@@ -5,6 +5,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:;"><meta http-equiv="X-XSS-Protection" content="1; mode=block"><meta http-equiv="X-Content-Type-Options" content="nosniff"><meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ziad Fouda - Portfolio</title>
+    <link rel="icon" type="image/jpeg" href="avatar.jpg">
     <meta name="description" content="Portfolio of Ziad Mahmoud Said Fouda — Software Developer, AI & Cloud Technologist, and High School Honors Student.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,22 +55,34 @@
         <!-- Hero -->
         <section id="hero">
             <div class="hero-content">
-                <div class="hero-avatar-wrap anim-up">
-                    <div class="hero-avatar-ring">
-                        <img src="avatar.jpg" alt="Ziad Mahmoud Said Fouda" class="hero-avatar" width="134" height="134">
+                <div class="hero-grid">
+                    <div class="hero-left">
+                        <span class="hero-status anim-up"><span class="status-dot"></span>Available for Tech &amp; AI Collaborations</span>
+                        <p class="hero-greeting anim-up">Hello, I am</p>
+                        <h1 class="hero-name anim-up delay-1">Ziad<br><span class="gradient-text">Fouda</span></h1>
+                        <p class="hero-tagline anim-up delay-2">
+                            <span id="typewriter"></span><span class="cursor">|</span>
+                        </p>
+                        <div class="hero-cta anim-up delay-3">
+                            <a href="#projects" class="btn-primary">View My Work</a>
+                            <a href="cv.pdf" download="Ziad_Fouda_CV.pdf" class="btn-outline">Download CV</a>
+                            <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn-ghost">View Web CV ↗</a>
+                        </div>
                     </div>
-                    <span class="hero-status"><span class="status-dot"></span>Available for Tech &amp; AI Collaborations</span>
+                    <div class="hero-right anim-up delay-2">
+                        <div class="portrait-stage">
+                            <div class="portrait-aura"></div>
+                            <div class="portrait-frame" id="portraitTilt">
+                                <div class="portrait-inner">
+                                    <img src="avatar.jpg" alt="Ziad Mahmoud Said Fouda" class="portrait-img" width="312" height="312">
+                                </div>
+                            </div>
+                            <div class="float-badge badge-top">🏆 3× Best Project</div>
+                            <div class="float-badge badge-bottom">🎓 3.85 GPA · Honors</div>
+                        </div>
+                    </div>
                 </div>
-                <p class="hero-greeting anim-up">Hello, I am</p>
-                <h1 class="hero-name anim-up delay-1">Ziad<br><span class="gradient-text">Fouda</span></h1>
-                <p class="hero-tagline anim-up delay-2">
-                    <span id="typewriter"></span><span class="cursor">|</span>
-                </p>
-                <div class="hero-cta anim-up delay-3">
-                    <a href="#projects" class="btn-primary">View My Work</a>
-                    <a href="cv.pdf" download="Ziad_Fouda_CV.pdf" class="btn-outline">Download CV</a>
-                </div>
-                <div class="hero-stats anim-up delay-4">
+                <div class="hero-stats">
                     <div class="hero-stat">
                         <span class="stat-num" data-target="3.85" data-decimal="true">0</span>
                         <span class="stat-label">GPA</span>
@@ -247,9 +260,9 @@
                     <div class="timeline-item reveal">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
-                            <span class="timeline-date">2025–2026</span>
-                            <h3>🏆 Best Integrated Project — Semester 1</h3>
-                            <p>Awarded for the <strong>AirCred</strong> clean energy initiative at the Egyptian American International School (EAIS), Grade 11-E.</p>
+                            <span class="timeline-date">August 2026</span>
+                            <h3>🥇 Best Project — DECI Level 3</h3>
+                            <p>Awarded for <strong>LinkSafe</strong>, a real-time URL threat verification web application developed at the MCIT Digital Egypt Cubs Initiative (DECI) Summer Camp.</p>
                         </div>
                     </div>
                     <div class="timeline-item reveal">
@@ -258,6 +271,14 @@
                             <span class="timeline-date">2025–2026</span>
                             <h3>🏆 Best Integrated Project — Semester 2</h3>
                             <p>Awarded for the <strong>EduVerse</strong> academic collaboration platform at the Egyptian American International School (EAIS), Grade 11-E.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2025–2026</span>
+                            <h3>🏆 Best Integrated Project — Semester 1</h3>
+                            <p>Awarded for the <strong>AirCred</strong> clean energy initiative at the Egyptian American International School (EAIS), Grade 11-E.</p>
                         </div>
                     </div>
                     <div class="timeline-item reveal">
@@ -274,14 +295,6 @@
                             <span class="timeline-date">Grade 11</span>
                             <h3>🤝 6 Keys Award — Collaboration</h3>
                             <p>Recognized for exemplary <strong>teamwork and collaborative leadership</strong> at EAIS.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <span class="timeline-date">August 2026</span>
-                            <h3>🥇 Best Project — DECI Level 3</h3>
-                            <p>Awarded for <strong>LinkSafe</strong>, a real-time URL threat verification web application developed at the MCIT Digital Egypt Cubs Initiative (DECI) Summer Camp.</p>
                         </div>
                     </div>
                     <div class="timeline-item reveal">
@@ -564,9 +577,23 @@
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.05 });
 
     document.querySelectorAll('.reveal, .anim-up, .hero-stats').forEach(el => observer.observe(el));
+
+    // ===== PORTRAIT 3D TILT =====
+    const portraitTilt = document.getElementById('portraitTilt');
+    if (portraitTilt) {
+        portraitTilt.addEventListener('mousemove', e => {
+            const rect = portraitTilt.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            portraitTilt.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 16}deg)`;
+        });
+        portraitTilt.addEventListener('mouseleave', () => {
+            portraitTilt.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        });
+    }
 
     function animateCounter(el) {
         const target = parseFloat(el.dataset.target);
@@ -609,7 +636,8 @@
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
             e.preventDefault();
-            document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
         });
     });
 
