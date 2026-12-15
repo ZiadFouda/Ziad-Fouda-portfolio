@@ -1,569 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ziad Mahmoud Said Fouda — CV</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #0b1220;
-            --surface: #131d33;
-            --primary: #2e6bd6;
-            --highlight: #7fb0ff;
-            --text: #ffffff;
-            --text-sec: #94a3b8;
-            --text-muted: #64748b;
-            --border: rgba(255,255,255,0.08);
-            --gold: #eab308;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziad Mahmoud Said Fouda &ndash; Curriculum Vitae</title>
+<meta name="description" content="Curriculum Vitae of Ziad Mahmoud Said Fouda, Software Developer and Grade 12 Honors Student specializing in artificial intelligence, cloud computing, and cybersecurity.">
+<meta name="author" content="Ziad Mahmoud Said Fouda">
+<style>
+@page { size: A4; margin: 8.5mm 11.5mm; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: Calibri, Carlito, "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 9.4pt;
+  line-height: 1.28;
+  color: #1e293b;
+  background: #e2e8f0;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0;
+}
+.page {
+  max-width: 210mm;
+  margin: 22px auto;
+  background: #ffffff;
+  padding: 11mm 12mm;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.14);
+  border-radius: 6px;
+}
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+/* Executive Header Banner harmonizing with portrait */
+.hero-banner {
+  background: linear-gradient(135deg, #060d1f 0%, #0f2554 58%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 9px;
+  padding: 11pt 14pt;
+  border-bottom: 2.5pt solid #38bdf8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14pt;
+  margin-bottom: 7pt;
+}
+.hero-info { flex: 1; min-width: 0; }
+h1 {
+  font-size: 20pt;
+  font-weight: 700;
+  letter-spacing: 0.3pt;
+  color: #ffffff;
+  line-height: 1.1;
+}
+.headline {
+  font-size: 9.8pt;
+  font-weight: 600;
+  color: #93c5fd;
+  margin-top: 3pt;
+  letter-spacing: 0.15pt;
+}
+.contact {
+  font-size: 8.6pt;
+  color: #e2e8f0;
+  margin-top: 4pt;
+  line-height: 1.4;
+}
+.contact a { color: #7dd3fc; text-decoration: none; }
+.sep { color: #64748b; padding: 0 4pt; }
+.hero-banner .sep { color: rgba(148, 163, 184, 0.55); }
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg);
-            color: var(--text-sec);
-            line-height: 1.6;
-        }
+/* Creative Double-Halo Portrait Frame */
+.avatar-frame {
+  flex-shrink: 0;
+  padding: 2.5pt;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #2563eb 100%);
+  box-shadow: 0 0 0 2.5pt rgba(56, 189, 248, 0.22), 0 6px 16px rgba(2, 6, 23, 0.5);
+}
+.avatar-inner {
+  padding: 1.5pt;
+  border-radius: 50%;
+  background: #071126;
+}
+.avatar-img {
+  width: 68pt;
+  height: 68pt;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
 
-        .cv-container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem;
-        }
+/* Executive Key Highlights Strip */
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6pt;
+  margin-bottom: 8pt;
+}
+.metric-box {
+  background: #f8fafc;
+  border: 0.75pt solid #dbeafe;
+  border-top: 2pt solid #2563eb;
+  border-radius: 5px;
+  padding: 4pt 6pt;
+  text-align: center;
+}
+.metric-val {
+  display: block;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #0f2554;
+  line-height: 1.15;
+}
+.metric-lbl {
+  display: block;
+  font-size: 7.5pt;
+  color: #475569;
+  margin-top: 1pt;
+}
 
-        /* Header */
-        .cv-header {
-            text-align: center;
-            margin-bottom: 2.5rem;
-            padding-bottom: 2rem;
-            border-bottom: 2px solid var(--primary);
-        }
+/* Sections & Headings */
+section { margin-bottom: 6.5pt; }
+section:last-child { margin-bottom: 0; }
+h2 {
+  font-size: 9.8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.1pt;
+  color: #0f2554;
+  border-left: 3pt solid #2563eb;
+  padding: 1pt 0 1.5pt 6pt;
+  border-bottom: 0.75pt solid #cbd5e1;
+  margin-bottom: 4.5pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+.summary-text {
+  color: #334155;
+  text-align: left;
+}
 
-        .cv-name {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 2.8rem;
-            font-weight: 700;
-            color: var(--text);
-            letter-spacing: -0.5px;
-            margin-bottom: 0.5rem;
-        }
+/* Entries & Project Cards */
+.entry {
+  margin-bottom: 4.8pt;
+  padding-left: 7pt;
+  border-left: 1.75pt solid #93c5fd;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.entry:last-child { margin-bottom: 0; }
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8pt;
+}
+.title { font-weight: 700; color: #0f172a; }
+.role-tag { color: #334155; font-weight: 500; }
+.date {
+  font-weight: 600;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 0.5pt solid #bfdbfe;
+  border-radius: 99px;
+  padding: 0.5pt 6pt;
+  white-space: nowrap;
+  font-size: 8.2pt;
+}
+.sub {
+  font-style: italic;
+  color: #475569;
+  font-size: 8.7pt;
+  margin-top: 0.5pt;
+}
+.link {
+  font-size: 8.5pt;
+  margin-top: 1.5pt;
+}
+.link a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+ul { margin: 1.5pt 0 0 13pt; }
+li { margin-bottom: 0.8pt; color: #1e293b; }
+.label { font-weight: 700; color: #0f172a; }
 
-        .cv-role {
-            font-size: 1.15rem;
-            color: var(--highlight);
-            font-weight: 500;
-            margin-bottom: 1rem;
-        }
+/* Awards */
+.award-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8pt;
+  padding: 2pt 0;
+  border-bottom: 0.5pt solid #f1f5f9;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.award-row:last-child { border-bottom: none; }
 
-        .cv-contact {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-            font-size: 0.9rem;
-            color: var(--text-sec);
-        }
+/* Skills & Certifications */
+.cert-list { margin: 1pt 0 0 13pt; }
+.cert-list li { margin-bottom: 1.8pt; }
+.skills p { margin-bottom: 1.6pt; }
+.skills p:last-child { margin-bottom: 0; }
+.lang-line { font-size: 9.2pt; color: #1e293b; }
 
-        .cv-contact a {
-            color: var(--highlight);
-            text-decoration: none;
-        }
+/* Floating Action Bar (screen only) */
+.dl-bar {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+.dl-btn {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  background: linear-gradient(135deg, #0f2554, #1d4ed8);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(29, 78, 216, 0.35);
+}
+.dl-btn.secondary {
+  background: #ffffff;
+  color: #0f2554;
+  border: 1.5px solid #0f2554;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
 
-        .cv-contact a:hover { text-decoration: underline; }
-
-        /* Sections */
-        .cv-section {
-            margin-bottom: 2.5rem;
-        }
-
-        .cv-section-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: var(--text);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            padding-bottom: 0.5rem;
-            border-bottom: 1px solid var(--border);
-            margin-bottom: 1.25rem;
-            position: relative;
-        }
-
-        .cv-section-title::after {
-            content: '';
-            position: absolute;
-            bottom: -1px;
-            left: 0;
-            width: 60px;
-            height: 2px;
-            background: var(--primary);
-        }
-
-        /* Profile */
-        .cv-profile {
-            font-size: 0.95rem;
-            line-height: 1.8;
-            color: var(--text-sec);
-        }
-
-        /* Education */
-        .cv-edu-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 0.75rem;
-        }
-
-        .cv-edu-item h3 {
-            font-size: 1.05rem;
-            color: var(--text);
-            font-weight: 600;
-        }
-
-        .cv-edu-item .cv-date {
-            font-size: 0.85rem;
-            color: var(--highlight);
-            font-family: 'Space Grotesk', sans-serif;
-            white-space: nowrap;
-        }
-
-        .cv-edu-detail {
-            font-size: 0.9rem;
-            color: var(--text-sec);
-            margin-bottom: 0.25rem;
-        }
-
-        /* Awards */
-        .cv-award-item {
-            margin-bottom: 1rem;
-            padding-left: 1.25rem;
-            position: relative;
-        }
-
-        .cv-award-item::before {
-            content: '★';
-            position: absolute;
-            left: 0;
-            top: 0;
-            color: var(--gold);
-            font-size: 0.8rem;
-        }
-
-        .cv-award-item h3 {
-            font-size: 1rem;
-            color: var(--text);
-            font-weight: 600;
-            margin-bottom: 0.15rem;
-        }
-
-        .cv-award-item p {
-            font-size: 0.875rem;
-        }
-
-        .cv-award-item .cv-meta {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Certifications */
-        .cv-cert-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0.75rem;
-        }
-
-        .cv-cert-item {
-            padding: 0.75rem 1rem;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-        }
-
-        .cv-cert-item h4 {
-            font-size: 0.9rem;
-            color: var(--text);
-            font-weight: 600;
-            margin-bottom: 0.15rem;
-        }
-
-        .cv-cert-item p {
-            font-size: 0.8rem;
-            color: var(--text-sec);
-        }
-
-        .cv-cert-item .cv-meta {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Projects */
-        .cv-project-item {
-            margin-bottom: 1.25rem;
-            padding-left: 1.25rem;
-            border-left: 2px solid var(--primary);
-        }
-
-        .cv-project-item h3 {
-            font-size: 1.05rem;
-            color: var(--text);
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-        }
-
-        .cv-project-item .cv-tagline {
-            font-size: 0.9rem;
-            color: var(--highlight);
-            font-style: italic;
-            margin-bottom: 0.35rem;
-        }
-
-        .cv-project-item p {
-            font-size: 0.875rem;
-        }
-
-        .cv-project-item .cv-link {
-            font-size: 0.85rem;
-            color: var(--highlight);
-            text-decoration: none;
-        }
-
-        .cv-project-item .cv-link:hover { text-decoration: underline; }
-
-        /* Skills */
-        .cv-skills-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.25rem;
-        }
-
-        .cv-skill-cat h4 {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--text-muted);
-            margin-bottom: 0.5rem;
-        }
-
-        .cv-skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-        }
-
-        .cv-tag {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            padding: 0.3rem 0.75rem;
-            border-radius: 100px;
-            font-size: 0.8rem;
-            color: var(--highlight);
-        }
-
-        /* Languages */
-        .cv-lang-row {
-            display: flex;
-            gap: 2rem;
-            font-size: 0.9rem;
-        }
-
-        .cv-lang-row span { color: var(--text); font-weight: 500; }
-
-        /* Print Styles */
-        @media print {
-            body {
-                background: white;
-                color: #333;
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-
-            .cv-container {
-                padding: 1rem 1.5rem;
-            }
-
-            .cv-name { color: #111; font-size: 2.2rem; }
-            .cv-role { color: #2e6bd6; }
-            .cv-contact { color: #555; }
-            .cv-contact a { color: #2e6bd6; }
-            .cv-section-title { color: #111; border-bottom-color: #ddd; }
-            .cv-section-title::after { background: #2e6bd6; }
-            .cv-profile { color: #444; }
-            .cv-edu-item h3 { color: #111; }
-            .cv-edu-item .cv-date { color: #2e6bd6; }
-            .cv-edu-detail { color: #555; }
-            .cv-award-item h3 { color: #111; }
-            .cv-award-item p { color: #555; }
-            .cv-award-item .cv-meta { color: #888; }
-            .cv-cert-item { background: #f8f9fa; border-color: #e0e0e0; }
-            .cv-cert-item h4 { color: #111; }
-            .cv-cert-item p { color: #555; }
-            .cv-cert-item .cv-meta { color: #888; }
-            .cv-project-item { border-left-color: #2e6bd6; }
-            .cv-project-item h3 { color: #111; }
-            .cv-project-item .cv-tagline { color: #2e6bd6; }
-            .cv-project-item p { color: #555; }
-            .cv-project-item .cv-link { color: #2e6bd6; }
-            .cv-skill-cat h4 { color: #888; }
-            .cv-tag { background: #f0f4ff; border-color: #d0dcf0; color: #2e6bd6; }
-            .cv-lang-row span { color: #111; }
-            .cv-lang-row { color: #555; }
-
-            .no-print { display: none !important; }
-        }
-
-        /* Print Button */
-        .print-btn {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            background: var(--primary);
-            color: white;
-            border: none;
-            padding: 1rem 2rem;
-            border-radius: 100px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            box-shadow: 0 10px 30px rgba(46, 107, 214, 0.4);
-            transition: all 0.3s ease;
-            z-index: 100;
-        }
-
-        .print-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(46, 107, 214, 0.5);
-        }
-
-        @media (max-width: 600px) {
-            .cv-cert-grid, .cv-skills-grid { grid-template-columns: 1fr; }
-            .cv-edu-item { flex-direction: column; }
-            .cv-contact { flex-direction: column; gap: 0.5rem; }
-        }
-    </style>
+@media print {
+  body { background: #ffffff; }
+  .page { margin: 0; padding: 0; box-shadow: none; max-width: none; border-radius: 0; }
+  .dl-bar { display: none !important; }
+}
+@media (max-width: 640px) {
+  .page { margin: 0; padding: 16px; border-radius: 0; }
+  .hero-banner { flex-direction: column-reverse; text-align: center; }
+  .metrics-strip { grid-template-columns: repeat(2, 1fr); }
+  .row, .award-row { flex-direction: column; gap: 2px; }
+}
+</style>
 </head>
 <body>
-
-    <button class="print-btn no-print" onclick="window.print()">📄 Save as PDF</button>
-
-    <div class="cv-container">
-
-        <!-- Header -->
-        <header class="cv-header">
-            <h1 class="cv-name">Ziad Mahmoud Said Fouda</h1>
-            <p class="cv-role">Student · Developer · Innovator</p>
-            <div class="cv-contact">
-                <span>📍 Cairo, Egypt</span>
-                <a href="https://linkedin.com/in/ziad-f-4a5578345" target="_blank">🔗 LinkedIn</a>
-                <a href="https://ziadfouda.github.io/Ziad-Fouda-portfolio/ziad-portfolio/" target="_blank">🌐 Portfolio</a>
-            </div>
-        </header>
-
-        <!-- Profile -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Profile</h2>
-            <p class="cv-profile">Driven and detail-oriented Grade 11 student at the Egyptian American International School (EAIS) with a 3.85 GPA and a strong technical foundation in programming, cloud infrastructure, and artificial intelligence. Holds industry-recognized certifications from Huawei ICT Academy, Anthropic, and Egypt's Ministry of Communications and Information Technology (MCIT), with hands-on exposure to large language models, data organization, and digital content creation. Awarded "Best Integrated Project" for both semesters and recognized on the Honor Roll. Currently preparing for the Digital SAT.</p>
-        </section>
-
-        <!-- Education -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Education</h2>
-            <div class="cv-edu-item">
-                <h3>Egyptian American International School (EAIS)</h3>
-                <span class="cv-date">2024 – Present</span>
-            </div>
-            <p class="cv-edu-detail">Grade 11E · American Diploma Track · GPA: 3.85 (Honors)</p>
-        </section>
-
-        <!-- Awards & Honors -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Awards & Honors</h2>
-
-            <div class="cv-award-item">
-                <h3>Honor Roll — Certificate of Merit</h3>
-                <p>Achieved Honors standing with a 3.85 GPA in Grade 11E at EAIS.</p>
-                <span class="cv-meta">EAIS — Academic Year 2024–2025</span>
-            </div>
-
-            <div class="cv-award-item">
-                <h3>Best Integrated Project — Semester 1 (AirCred)</h3>
-                <p>Awarded for designing a clean energy signal tower replacement powered by solar panels.</p>
-                <span class="cv-meta">EAIS — Academic Year 2025–2026</span>
-            </div>
-
-            <div class="cv-award-item">
-                <h3>Best Integrated Project — Semester 2 (EduVerse)</h3>
-                <p>Awarded for building a comprehensive academic platform for student collaboration.</p>
-                <span class="cv-meta">EAIS — Academic Year 2025–2026</span>
-            </div>
-
-            <div class="cv-award-item">
-                <h3>6 Keys Award — Collaboration</h3>
-                <p>Recognized for outstanding collaborative skills in Grade 11E.</p>
-                <span class="cv-meta">EAIS — Academic Year 2024–2025</span>
-            </div>
-
-            <div class="cv-award-item">
-                <h3>Premium Award — Digital Egypt Cubs Initiative (DECI)</h3>
-                <p>Certificate of Achievement, Summer Camp (Second Batch 23/24).</p>
-                <span class="cv-meta">Ministry of Communications & IT — August 2024</span>
-            </div>
-        </section>
-
-        <!-- Certifications -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Certifications</h2>
-            <div class="cv-cert-grid">
-                <div class="cv-cert-item">
-                    <h4>HCIA — Cloud Computing</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>HCIA — Artificial Intelligence</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>HCIA — Datacom</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>HCIA — Storage</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>HCIA — Big Data</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>Prompt Engineering</h4>
-                    <p>Anthropic</p>
-                    <span class="cv-meta">2025</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>Real-World Prompt Engineering</h4>
-                    <p>Anthropic</p>
-                    <span class="cv-meta">2025</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>DECI Certificate of Achievement</h4>
-                    <p>Ministry of Communications & IT (MCIT)</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>Python Essentials 1</h4>
-                    <p>Cisco Networking Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>Introduction to Cybersecurity</h4>
-                    <p>Cisco Networking Academy</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>Junior Data Analyst</h4>
-                    <p>HP LIFE</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-                <div class="cv-cert-item">
-                    <h4>HTML Interactive</h4>
-                    <p>SoloLearn</p>
-                    <span class="cv-meta">2024</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Projects</h2>
-
-            <div class="cv-project-item">
-                <h3>AirCred</h3>
-                <p class="cv-tagline">Connecting People, Powering the Planet</p>
-                <p>Designed a next-generation clean energy solution to replace traditional signal towers with eco-friendly alternatives that emit lower radiation and are powered entirely by integrated solar panels and air purification filters. Built the companion app "AirCred" for monitoring and management. Won Best Integrated Project — Semester 1.</p>
-            </div>
-
-            <div class="cv-project-item">
-                <h3>EduVerse</h3>
-                <p class="cv-tagline">Discover Your Academic Universe</p>
-                <p>Built a comprehensive academic platform for student collaboration, academic planning, and course discovery. Won Best Integrated Project — Semester 2.</p>
-                <a href="https://ziadfouda.softr.app" target="_blank" class="cv-link">🔗 ziadfouda.softr.app</a>
-            </div>
-
-            <div class="cv-project-item">
-                <h3>LinkSafe</h3>
-                <p class="cv-tagline">Verify. Protect. Stay Safe.</p>
-                <p>Built a web-based cybersecurity tool that verifies and analyzes URLs to protect users from phishing, malware, and malicious links. Provides real-time safety checks and threat detection for secure browsing.</p>
-                <a href="https://ziadfouda.github.io/LINKSAFE/" target="_blank" class="cv-link">🔗 ziadfouda.github.io/LINKSAFE</a>
-            </div>
-
-            <div class="cv-project-item">
-                <h3>STORYVERSE</h3>
-                <p class="cv-tagline">The Great Science Expedition — Interactive 3D Educational Platform</p>
-                <p>Developed a multi-world interactive science adventure and 3D WebGL mini-game (React, Three.js, Framer Motion) featuring five subject worlds (Chemistry, Physics, Calculus, Economics, Mechanics), boss battle arenas, voice-acted characters, and Sophia's 3D VR Physics Quest with persistent local progress.</p>
-                <a href="https://ziadfouda.github.io/storyverse/" target="_blank" class="cv-link">🔗 ziadfouda.github.io/storyverse</a>
-            </div>
-
-            <div class="cv-project-item">
-                <h3>Z.edits</h3>
-                <p class="cv-tagline">Founder & Editor</p>
-                <p>Short-form video content channel specializing in high-retention video clipping and editing.</p>
-            </div>
-
-            <div class="cv-project-item">
-                <h3>System Optimization</h3>
-                <p>Customized smartphone interfaces, configured software-based privacy filters, and optimized Windows systems for improved performance and efficiency.</p>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Skills</h2>
-            <div class="cv-skills-grid">
-                <div class="cv-skill-cat">
-                    <h4>Programming & IT</h4>
-                    <div class="cv-skill-tags">
-                        <span class="cv-tag">Python</span>
-                        <span class="cv-tag">HTML/CSS</span>
-                        <span class="cv-tag">Cloud Computing</span>
-                        <span class="cv-tag">AI / LLMs</span>
-                        <span class="cv-tag">Networking</span>
-                        <span class="cv-tag">Cybersecurity</span>
-                    </div>
-                </div>
-                <div class="cv-skill-cat">
-                    <h4>Creative & Soft Skills</h4>
-                    <div class="cv-skill-tags">
-                        <span class="cv-tag">Video Editing</span>
-                        <span class="cv-tag">Prompt Engineering</span>
-                        <span class="cv-tag">Data Analysis</span>
-                        <span class="cv-tag">Content Creation</span>
-                        <span class="cv-tag">Collaboration</span>
-                        <span class="cv-tag">Leadership</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Languages -->
-        <section class="cv-section">
-            <h2 class="cv-section-title">Languages</h2>
-            <div class="cv-lang-row">
-                <p><span>Arabic</span> — Native</p>
-                <p><span>English</span> — Fluent</p>
-            </div>
-        </section>
-
+<div class="dl-bar">
+  <a class="dl-btn" href="cv.pdf" download="Ziad_Fouda_CV.pdf">Download PDF</a>
+  <button class="dl-btn secondary" type="button" onclick="window.print()">Print</button>
+</div>
+<main class="page">
+<header class="hero-banner">
+  <div class="hero-info">
+    <h1>Ziad Mahmoud Said Fouda</h1>
+    <p class="headline">Software Developer &middot; Artificial Intelligence, Cloud &amp; Cybersecurity &middot; Grade 12 Honors Student</p>
+    <p class="contact">
+      Cairo, Egypt<span class="sep">|</span><a href="mailto:ziadfouda2009@gmail.com">ziadfouda2009@gmail.com</a><span class="sep">|</span><a href="https://linkedin.com/in/ziad-f-4a5578345" target="_blank" rel="noopener noreferrer">linkedin.com/in/ziad-f-4a5578345</a><span class="sep">|</span><a href="https://github.com/ZiadFouda" target="_blank" rel="noopener noreferrer">github.com/ZiadFouda</a><br>
+      Portfolio: <a href="https://ziadfouda.github.io/Ziad-Fouda-portfolio/ziad-portfolio/" target="_blank" rel="noopener noreferrer">ziadfouda.github.io/Ziad-Fouda-portfolio/ziad-portfolio</a><span class="sep">|</span><a href="https://linktr.ee/ZiadFouda" target="_blank" rel="noopener noreferrer">linktr.ee/ZiadFouda</a>
+    </p>
+  </div>
+  <div class="avatar-frame">
+    <div class="avatar-inner">
+      <img src="avatar.jpg" alt="Ziad Mahmoud Said Fouda" class="avatar-img">
     </div>
+  </div>
+</header>
 
+<div class="metrics-strip">
+  <div class="metric-box"><span class="metric-val">3.85 GPA</span><span class="metric-lbl">Honor Roll &middot; EAIS</span></div>
+  <div class="metric-box"><span class="metric-val">18 Certifications</span><span class="metric-lbl">MCIT &middot; Huawei &middot; Anthropic &middot; Cisco</span></div>
+  <div class="metric-box"><span class="metric-val">6 Live Apps &amp; Repos</span><span class="metric-lbl">Web &middot; 3D &middot; AI &middot; Security</span></div>
+  <div class="metric-box"><span class="metric-val">6 Honors &amp; Awards</span><span class="metric-lbl">3&times; Best Project Winner</span></div>
+</div>
+
+<section>
+  <h2>Summary</h2>
+  <p class="summary-text">Accomplished Grade 12 Honors student at the Egyptian American International School (EAIS) maintaining a 3.85 GPA, with a demonstrated track record of architecting, developing, and deploying production-grade software. Independently delivered five live web applications and an open-source AI video platform spanning cybersecurity, education technology, interactive 3D learning, physics simulation, and automated media processing. Credentialed with 18 industry certifications from Egypt&rsquo;s Ministry of Communications and Information Technology (MCIT), Huawei ICT Academy, Anthropic, and Cisco, including completion of MCIT&rsquo;s Level 3 Artificial Intelligence and Data Science track (Batch 4, Sep 2026). Recipient of six academic and technical distinctions, including three Best Project awards. Seeking opportunities to contribute to software engineering, applied AI, and innovation-driven initiatives.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="title">Egyptian American International School (EAIS)</span><span class="date">Expected Graduation: 2027</span></div>
+    <p class="sub">American High School Diploma &middot; Cairo, Egypt</p>
+    <ul>
+      <li>Enrolled in Grade 12; achieved a 3.85 GPA in Grade 11 and earned the Honor Roll Certificate of Merit.</li>
+      <li>Awarded the Best Integrated Project distinction in both semesters of Grade 11 (2025&ndash;2026).</li>
+      <li>Standardized Testing: Digital SAT Candidate (currently in preparation).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Projects</h2>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">LinkSafe</span> <span class="role-tag">| Cybersecurity Web Application</span></span><span class="date">Aug 2026</span></div>
+    <p class="sub">React &middot; Vite &middot; Tailwind CSS</p>
+    <ul>
+      <li>Engineered a real-time URL verification platform that inspects links for phishing, malware, and deceptive threat indicators prior to navigation.</li>
+      <li>Designed a responsive security dashboard presenting actionable threat assessments and clear safety metrics.</li>
+      <li>Awarded Best Project at the MCIT Digital Egypt Cubs Initiative (DECI) Level 3 Summer Camp.</li>
+    </ul>
+    <p class="link"><a href="https://ziadfouda.github.io/LINKSAFE/" target="_blank" rel="noopener noreferrer">ziadfouda.github.io/LINKSAFE</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">Mrs. Nashwa Abdelhalim Academy</span> <span class="role-tag">| Full-Stack Learning Management Platform</span></span><span class="date">Oct 2026</span></div>
+    <p class="sub">Node.js &middot; JavaScript &middot; HTML5 &middot; CSS3</p>
+    <ul>
+      <li>Architected a full-stack learning management platform for Digital SAT and EST English preparation, designed to support more than 300 American Diploma students across Grades 10&ndash;12.</li>
+      <li>Implemented role-based access control spanning five dedicated portals: Administrator, Manager, Teacher, Student, and Parent.</li>
+      <li>Built timed online examinations, structured curriculum delivery, payment verification workflows, and parent progress tracking.</li>
+    </ul>
+    <p class="link"><a href="https://ziadfouda.github.io/mrs-nashwa-academy/" target="_blank" rel="noopener noreferrer">ziadfouda.github.io/mrs-nashwa-academy</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">ClipForge AI</span> <span class="role-tag">| AI Video Repurposing Platform</span></span><span class="date">Sep 2026</span></div>
+    <p class="sub">Next.js &middot; TypeScript &middot; FFmpeg &middot; yt-dlp &middot; Gemini API &middot; AssemblyAI</p>
+    <ul>
+      <li>Constructed an automated AI media pipeline transforming long-form videos into 9:16 vertical short-form clips with burned-in captions and 1080p Full HD exports.</li>
+      <li>Integrated large language model scoring to evaluate virality, synthesize three distinct hook variations per clip, and forecast performance across YouTube Shorts, TikTok, Instagram Reels, and Snapchat Spotlight.</li>
+      <li>Enabled bilingual transcription and narrative analysis across Arabic (including Egyptian dialect) and English.</li>
+    </ul>
+    <p class="link"><a href="https://github.com/ZiadFouda/CLIPFORGE" target="_blank" rel="noopener noreferrer">github.com/ZiadFouda/CLIPFORGE</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">STORYVERSE</span> <span class="role-tag">| Interactive 3D Educational Game (Grade 12 Integrated Project)</span></span><span class="date">Nov 2026</span></div>
+    <p class="sub">React &middot; Three.js &middot; Framer Motion &middot; Vite</p>
+    <ul>
+      <li>Transformed a Grade 6 storybook into an interactive 3D adventure spanning seven subject worlds: Physics, Chemistry, Calculus, Economics, ICT, Mechanics, and French.</li>
+      <li>Engineered interactive boss challenges, a crystal-collection progression system, persistent local save state, and an automated completion certificate.</li>
+      <li>Optimized initial load latency through route-level code splitting via React lazy loading.</li>
+    </ul>
+    <p class="link"><a href="https://ziadfouda.github.io/storyverse/" target="_blank" rel="noopener noreferrer">ziadfouda.github.io/storyverse</a><span class="sep">|</span><a href="https://read.bookcreator.com/8gbjpjIyrGZ4VtaSts2YogoACzD2/CE7Vk5A1Q6KrLGEXZGijcw" target="_blank" rel="noopener noreferrer">Companion Storybook (Book Creator)</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">Car Crash Investigation Lab</span> <span class="role-tag">| Interactive Physics Simulation</span></span><span class="date">Dec 2026</span></div>
+    <p class="sub">React &middot; HTML5 Canvas &middot; Vite</p>
+    <ul>
+      <li>Developed a browser-based physics laboratory simulating vehicular collisions and demonstrating conservation of momentum in real time.</li>
+      <li>Enabled configurable mass, velocity, and coefficient of restitution inputs alongside preset and procedurally generated forensic crash scenarios.</li>
+      <li>Built five collaborative student workstations integrated with a structured safety and reporting module.</li>
+    </ul>
+    <p class="link"><a href="https://ziadfouda.github.io/car-crash-investigation/" target="_blank" rel="noopener noreferrer">ziadfouda.github.io/car-crash-investigation</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">EduVerse</span> <span class="role-tag">| Academic Collaboration Platform</span></span><span class="date">2025&ndash;2026</span></div>
+    <p class="sub">Softr (No-Code Web Platform)</p>
+    <ul>
+      <li>Designed a centralized academic hub supporting peer collaboration, coursework planning, and course discovery; won Best Integrated Project (Grade 11, Semester 2) at EAIS.</li>
+    </ul>
+    <p class="link"><a href="https://ziadfouda.softr.app" target="_blank" rel="noopener noreferrer">ziadfouda.softr.app</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">AirCred</span> <span class="role-tag">| Sustainable Telecommunications Concept</span></span><span class="date">2025&ndash;2026</span></div>
+    <p class="sub">Product Design &middot; Mobile App Design &middot; Renewable Energy</p>
+    <ul>
+      <li>Proposed solar-powered telecommunications towers integrating air-purification systems and reduced emissions, accompanied by a mobile application concept; won Best Integrated Project (Grade 11, Semester 1) at EAIS.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span><span class="title">Data Science &amp; IoT Projects</span> <span class="role-tag">| MCIT DECI Level 3: Artificial Intelligence and Data Science</span></span><span class="date">Jul&ndash;Sep 2026</span></div>
+    <p class="sub">Python &middot; SQL &middot; Jupyter Notebook</p>
+    <ul>
+      <li><span class="label">City Library Summer Reading Analysis (Final Project):</span> consolidated multi-stage datasets, executed analytical SQL queries, performed rigorous data cleaning, and authored fairness and data-integrity reports.</li>
+      <li><span class="label">DigitaMart Sales Analysis (First-Term Project):</span> analyzed e-commerce revenue across electronics, apparel, groceries, and books in Cairo, Alexandria, Giza, and regional Egyptian markets.</li>
+      <li><span class="label">IoT Summer Competition Project:</span> applied Internet of Things (IoT) principles in an integrated, hands-on engineering implementation.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Honors &amp; Awards</h2>
+  <div class="award-row"><span><span class="title">Best Project Award</span> &mdash; MCIT DECI Level 3 Summer Camp (LinkSafe)</span><span class="date">Aug 2026</span></div>
+  <div class="award-row"><span><span class="title">Best Integrated Project Award</span> &mdash; Grade 11, Semester 2, EAIS (EduVerse)</span><span class="date">2025&ndash;2026</span></div>
+  <div class="award-row"><span><span class="title">Best Integrated Project Award</span> &mdash; Grade 11, Semester 1, EAIS (AirCred)</span><span class="date">2025&ndash;2026</span></div>
+  <div class="award-row"><span><span class="title">Honor Roll Certificate of Merit</span> &mdash; 3.85 GPA, EAIS</span><span class="date">Grade 11</span></div>
+  <div class="award-row"><span><span class="title">6 Keys Award for Collaboration</span> &mdash; EAIS</span><span class="date">Grade 11</span></div>
+  <div class="award-row"><span><span class="title">DECI Premium Award</span> &mdash; Certificate of Achievement, Summer Camp (Second Batch, 2023/24)</span><span class="date">Aug 2024</span></div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <ul class="cert-list">
+    <li><span class="label">MCIT, Digital Egypt Cubs Initiative (DECI):</span> Level 3: Artificial Intelligence and Data Science, Certificate of Completion (Batch 4, Sep 2026; managed by eYouth); Level 3 (AI) Phase 2 Summer Competition; Level 2 Nanodegree (with Udacity); Level 1</li>
+    <li><span class="label">Huawei ICT Academy:</span> Artificial Intelligence; Big Data; Cloud Computing; Cloud Basics (CRA); Data Organization (CRA); Datacom; Storage</li>
+    <li><span class="label">Anthropic:</span> Prompt Engineering; Real-World Prompt Engineering; Claude Code 101</li>
+    <li><span class="label">Cisco Networking Academy:</span> Python Essentials 1; Introduction to Cybersecurity</li>
+    <li><span class="label">HP LIFE:</span> Junior Data Analyst<span class="sep">|</span><span class="label">SoloLearn:</span> HTML Interactive</li>
+  </ul>
+</section>
+
+<section class="skills">
+  <h2>Technical Skills</h2>
+  <p><span class="label">Programming Languages:</span> Python, JavaScript, TypeScript, SQL, HTML5, CSS3</p>
+  <p><span class="label">Frameworks &amp; Libraries:</span> React, Next.js, Node.js, Three.js, Framer Motion, Tailwind CSS, Vite</p>
+  <p><span class="label">AI &amp; Data Science:</span> Prompt Engineering, Generative AI Integration (Gemini, AssemblyAI), Data Cleaning, Statistical Analysis, Jupyter Notebook</p>
+  <p><span class="label">Cloud, Networking &amp; Security:</span> Cloud Computing, Big Data, Storage, Data Communication (Datacom), Cybersecurity Fundamentals, Internet of Things (IoT)</p>
+  <p><span class="label">Tools &amp; Platforms:</span> Git, GitHub, GitHub Pages, FFmpeg, Softr, Claude Code</p>
+  <p><span class="label">Core Competencies:</span> Team Collaboration, Analytical Problem Solving, Video Editing, Content Creation</p>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p class="lang-line"><span class="label">Arabic</span> (Native)<span class="sep">|</span><span class="label">English</span> (Fluent)</p>
+</section>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('download') === 'true') {
+    var a = document.createElement('a');
+    a.href = 'cv.pdf';
+    a.download = 'Ziad_Fouda_CV.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+})();
+</script>
 </body>
 </html>
